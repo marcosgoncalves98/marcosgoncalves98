@@ -128,7 +128,7 @@ My academic interests include software architecture, secure systems, cloud compu
 
 <p align="center">
   <a href="https://github.com/marcosgoncalves98">
-    <img src="https://github-readme-stats.vercel.app/api?username=marcosgoncalves98&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" height="165"/>
+    <img src="https://github-stats-extended.vercel.app/api?username=marcosgoncalves98&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" height="165"/>
   </a>
   <a href="https://github.com/marcosgoncalves98">
     <img src="https://streak-stats.demolab.com?user=marcosgoncalves98&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak" height="165"/>
