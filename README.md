@@ -1,7 +1,7 @@
 <h1 align="center">Marcos Gonçalves</h1>
 <p align="center">
   <strong>Software Engineer &amp; Full-Stack Developer</strong><br/>
-  Software Architecture · Cloud Computing · Cybersecurity · Data Integration
+  Official Statistics · Software Architecture · Cybersecurity · Data Integration
 </p>
 <p align="center">Praia, Cabo Verde</p>
 
@@ -18,7 +18,9 @@ I am a software engineer and full-stack developer based in Cabo Verde, with prof
 
 I work at the **National Institute of Statistics of Cabo Verde (INE)**, developing and maintaining information systems that support official statistics, data collection, processing, integration and dissemination.
 
-My core stack is **C# / .NET, Angular and relational databases**, complemented by postgraduate training in cybersecurity and hands-on experience with AWS cloud architecture. I am currently pursuing a Master's degree in Computer Engineering at the University of Cabo Verde.
+My core professional stack is **C# / .NET, Angular and relational databases**, complemented by postgraduate training in cybersecurity. I am currently pursuing a Master's degree in Computer Engineering at the University of Cabo Verde.
+
+This GitHub account is dedicated to my institutional software development and professional work at INE. Personal and academic projects are maintained separately.
 
 I am particularly interested in building maintainable, secure and reliable applications that solve real-world problems, with an emphasis on software architecture, system interoperability and digital transformation.
 
@@ -52,21 +54,17 @@ Responsive web applications · Android (Java/Kotlin) · Hybrid and offline-capab
 
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-B91C1C?style=flat-square)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square)
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
 
 Database design · Data modelling · Dashboards · Statistical information systems
 
-### Cloud & DevOps
+### Development & deployment
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![IIS](https://img.shields.io/badge/IIS-2563EB?style=flat-square)
 
-AWS ECS Fargate · S3 · CloudFront · RDS · Lambda · CloudWatch · CI/CD
+Version control · Application deployment · Web application hosting
 
 ### Security & identity
 
@@ -77,31 +75,18 @@ AWS ECS Fargate · S3 · CloudFront · RDS · Lambda · CloudWatch · CI/CD
 
 Secure software development · Authentication and authorization · Cryptography · Vulnerability analysis and information security risk management
 
-### Data science & AI — academic and applied exploration
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-
-Data preprocessing · Machine learning · Deep learning · Predictive modelling
-
-Additional programming experience: Java, Kotlin, C++ and PHP.
-
-## Selected projects & professional experience
+## Institutional projects & professional experience
 
 | Project / domain | Overview |
 | :--- | :--- |
-| **Ilha Score** | Master's research project: a multi-sport platform for managing competitions, teams, schedules and results, with a cloud-based deployment. |
 | **Business statistics systems** | Development of systems that support business statistics and automated integration of administrative data. |
 | **Administrative data integration** | Data interoperability and harmonization to support official statistics. |
 | **Data request management** | Full-stack applications for managing data requests and related workflows. |
 | **Field operations management** | Information systems supporting survey personnel, performance management and data collection operations. |
 | **Statistical dissemination & mobile applications** | Web portals, multilingual applications and offline-capable data collection tools. |
-| **Cloud-native event platform** | Academic project implementing an AWS-based architecture with containerized APIs, managed databases and automated deployment. |
+| **Institutional systems interoperability** | Development and integration of APIs and services, with an emphasis on controlled access and secure data exchange. |
 
-> Much of my professional development takes place in private institutional repositories. Public GitHub metrics and repositories therefore represent only part of my experience.
+> Institutional source code is maintained in private repositories. This profile provides a high-level overview of my professional work without exposing confidential code or data. Public GitHub metrics represent only part of my institutional activity.
 
 Beyond software development, I supported the **2021 Population and Housing Census** and trained field interviewers for the **2023 Financial Inclusion Survey**.
 
@@ -114,15 +99,13 @@ Beyond software development, I supported the **2021 Population and Housing Censu
 | Bachelor's in Management Informatics | Jean Piaget University of Cabo Verde | 2016 – 2020 |
 | Power BI — Basic and Advanced Training | Estratégia Elementar | 2022 |
 
-My academic interests include software architecture, secure systems, cloud computing, mobile development, IoT and applied artificial intelligence.
+## Current professional focus
 
-## Current focus
-
-- Designing modern full-stack solutions with .NET and Angular.
-- Building secure, scalable and maintainable cloud architectures.
-- Improving interoperability between information systems and data sources.
-- Developing Ilha Score as part of my Master's research.
-- Exploring practical applications of machine learning and deep learning.
+- Developing and maintaining information systems for official statistics.
+- Designing reliable full-stack solutions with .NET and Angular.
+- Improving interoperability and secure integration of administrative and statistical data.
+- Strengthening application security, authentication and access control.
+- Supporting digital transformation, data collection and statistical dissemination.
 
 ## GitHub activity
 
@@ -137,7 +120,7 @@ My academic interests include software architecture, secure systems, cloud compu
 
 ## Let's connect
 
-I welcome professional conversations about software engineering, information systems, digital transformation, cloud computing and cybersecurity.
+I welcome professional conversations about software engineering, statistical information systems, digital transformation, data interoperability and cybersecurity.
 
 [LinkedIn](https://www.linkedin.com/in/marcos-gon%C3%A7alves-22385b214) · [GitHub](https://github.com/marcosgoncalves98)
 
